@@ -1,0 +1,15 @@
+POST http://127.0.0.1:8000/api/token/
+Content-Type: application/json
+
+{
+    "username": "admin",
+    "password": "admin"
+}
+###
+POST http://127.0.0.1:8000/blogs/1/comments/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU2NDk0NTM2LCJpYXQiOjE3NTY0OTQyMzYsImp0aSI6IjRmM2FiMGRjZjQ5ZjQ5M2M4NTIyMDJkMzUwZmI5NjlkIiwidXNlcl9pZCI6IjEifQ.0eBuQ_sSp3Vqgmzbww3XFNbEs4i-ylo8Ti0e9N3pvQY
+
+{
+     "content": "Awesome content. Loved it..."
+}
